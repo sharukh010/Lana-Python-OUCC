@@ -11,3 +11,5 @@ import random as magic
 
 
 print(magic.randint(1,10))
+
+# pip install module-name
