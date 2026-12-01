@@ -1,0 +1,11 @@
+Write a program for menu generator 
+There are collection 5 breakfast, lunch and dinner 
+
+When ever some one runs the program randomly generate a menu 
+that includes Breakfast , Lunch and Dinner 
+
+Sample Output: 
+Today's Menu: 
+Breakfast: Toast 
+Lunch: Burger 
+Dinner: Rice and curry 
